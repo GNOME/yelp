@@ -9,10 +9,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: yelp\n"
+"Project-Id-Version: yelp master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/yelp/issues/\n"
 "POT-Creation-Date: 2026-08-11 22:02+0000\n"
-"PO-Revision-Date: 2026-04-14 00:03+0200\n"
+"PO-Revision-Date: 2026-12-26 16:42+0100\n"
 "Last-Translator: Dušan Kazik <prescott66@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
 "Language: sk\n"
@@ -122,7 +122,7 @@ msgid ""
 "is not a well-formed XML document."
 msgstr ""
 "Nebolo možné vykonať syntaktickú analýzu súboru „%s“, pretože jeden alebo "
-"viac jeho priložených súborov nie je správne vytvoreným dokumentom XML."
+"viac jeho priložených súborov nie je správne naformátovaným XML dokumentom."
 
 #: libyelp/yelp-docbook-document.c:813
 msgid "Unknown"
@@ -132,7 +132,7 @@ msgstr "Neznámy"
 #: libyelp/yelp-man-document.c:278
 #, c-format
 msgid "The requested page was not found in the document ‘%s’."
-msgstr "Požadovaná stránka sa v dokumente „%s“ nenašla."
+msgstr "V dokumente „%s“ sa nenašla požadovaná stránka."
 
 #: libyelp/yelp-document.c:889
 #, c-format
@@ -295,7 +295,7 @@ msgstr "Dokument sa nenašiel"
 
 #: libyelp/yelp-view.c:1907
 msgid "Page Not Found"
-msgstr "Strana sa nenašla"
+msgstr "Stránka sa nenašla"
 
 #: libyelp/yelp-view.c:1910
 msgid "Cannot Read"
@@ -311,7 +311,7 @@ msgstr "Vyhľadať balíky obsahujúce tento dokument"
 
 #: org.gnome.Yelp.desktop.in:3
 msgid "Get help with GNOME"
-msgstr "Získajte pomoc s používaním prostredia GNOME"
+msgstr "Získava pomoc s používaním prostredia GNOME"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: org.gnome.Yelp.desktop.in:5
@@ -336,12 +336,7 @@ msgstr "Vyhľadať „%s“"
 #. TRANSLATORS Credit yourself here. Appears in about dialog.
 #: src/yelp-window.c:1172
 msgid "translator-credits"
-msgstr ""
-"Stanislav Višňovský <visnovsky@nenya.ms.mff.cuni.cz>\n"
-"Ivan Noris <vix@vazka.sk>\n"
-"Laco Gubík <lacogubik@googlemail.com>\n"
-"Pavol Klačanský <pavol@klacansky.com>\n"
-"Dušan Kazik <prescott66@gmail.com>"
+msgstr "Stanislav Visnovsky\nIvan Noris\nLaco Gubík\nPavol Klačanský\nDušan Kazik"
 
 #: src/yelp-window.ui:9
 msgid "New Window"
@@ -374,11 +369,11 @@ msgstr "O aplikácii Pomocník"
 # PV: Nebolo by lepšie naspäť?
 #: src/yelp-window.ui:78 src/yelp-window.ui:218
 msgid "Back"
-msgstr "Prejsť späť"
+msgstr "Prejde dozadu"
 
 #: src/yelp-window.ui:86 src/yelp-window.ui:226
 msgid "Forward"
-msgstr "Prejsť dopredu"
+msgstr "Prejde dopredu"
 
 #: src/yelp-window.ui:95
 msgid "Menu"
@@ -386,7 +381,7 @@ msgstr "Ponuka"
 
 #: src/yelp-window.ui:105
 msgid "Search (Ctrl+S)"
-msgstr "Vyhľadať (Ctrl+S)"
+msgstr "Vyhľadá (Ctrl+S)"
 
 #: src/yelp-window.ui:113
 msgid "Bookmarks"
@@ -394,7 +389,7 @@ msgstr "Záložky"
 
 #: src/yelp-window.ui:153
 msgid "Search in page…"
-msgstr "Hľadať na stránke…"
+msgstr "hľadať na stránke…"
 
 #: src/yelp-window.ui:161
 msgid "Previous"
