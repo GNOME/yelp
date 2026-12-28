@@ -4,21 +4,22 @@
 # Peteris Krisjanis <peteris.krisjanis@ttc.lv>, 2002.
 # Raivis Dejus <orvils@gmail.com>, 2006.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011, 2012, 2013, 2014, 2015, 2016, 2018, 2019.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: lv\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/yelp/issues\n"
-"POT-Creation-Date: 2019-01-25 11:28+0000\n"
-"PO-Revision-Date: 2019-03-03 12:52+0200\n"
-"Last-Translator: Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
-"Language-Team: Latvian <lata-l10n@googlegroups.com>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/yelp/issues/\n"
+"POT-Creation-Date: 2026-08-11 22:02+0000\n"
+"PO-Revision-Date: 2026-12-21 21:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 :"
-" 2);\n"
-"X-Generator: Lokalize 2.0\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : "
+"n%10==1 && n%100!=11 ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #. (itstool) path: msg/msgstr
 #. ID: install.tooltip
@@ -27,22 +28,21 @@ msgstr ""
 #. tooltip may also be used as the link text, if there's no link text in the
 #. document. Special elements in the message will be replaced with the
 #. appropriate content, as follows:
-#.
 #. <string/> - The package to install
-#.
-#: data/domains/yelp.xml.in:36
+#: yelp.xml.in:36
 msgid "Install <string/>"
 msgstr "Instalēt <string/>"
 
-#: data/yelp.appdata.xml.in:6
-msgid "GNOME Help"
-msgstr "GNOME palīdzība"
+#: data/org.gnome.Yelp.metainfo.xml.in:24 org.gnome.Yelp.desktop.in:2
+#: src/yelp-application.c:308 src/yelp-window.c:1112 src/yelp-window.c:1163
+msgid "Help"
+msgstr "Palīdzība"
 
-#: data/yelp.appdata.xml.in:7
+#: data/org.gnome.Yelp.metainfo.xml.in:25
 msgid "Help viewer for GNOME"
 msgstr "Palīdzības skatītājs GNOME videi"
 
-#: data/yelp.appdata.xml.in:9
+#: data/org.gnome.Yelp.metainfo.xml.in:27
 msgid ""
 "Yelp is the GNOME help viewer. It is the default Mallard viewer, but it can "
 "also display DocBook, info, man, and HTML documentation."
@@ -50,7 +50,7 @@ msgstr ""
 "Yelp ir GNOME palīdzības skatītājs. Tas ir noklusējuma Mallard skatītājs, "
 "bet tas var attēlot arī DocBook, info, man un HTML dokumentāciju."
 
-#: data/yelp.appdata.xml.in:13
+#: data/org.gnome.Yelp.metainfo.xml.in:31
 msgid ""
 "It makes it easy to find the documentation you need, with interactive search "
 "and bookmarks."
@@ -58,95 +58,97 @@ msgstr ""
 "Ar to var viegli atrast vajadzīgo dokumentāciju; tajā ir interaktīva "
 "meklēšana un grāmatzīmes."
 
-#: data/yelp.appdata.xml.in:17
+#: data/org.gnome.Yelp.metainfo.xml.in:35
 msgid ""
 "It also has an editor mode, which shows editorial comments and revision "
 "statuses when editing Mallard documents."
 msgstr ""
-"Tam ir arī redaktora režīms, kas rāda redakcionālos komentārus un pārskatu "
-"statusus, kad rediģē Mallard dokumentus."
+"Tam ir arī redaktora režīms, kas, rediģējot Mallard dokumentus, rāda "
+"redakcionālos komentārus un versiju statusus."
 
-#: data/yelp.appdata.xml.in:30
+#: data/org.gnome.Yelp.metainfo.xml.in:42
+msgid "Main window"
+msgstr "Galvenais logs"
+
+#: data/org.gnome.Yelp.metainfo.xml.in:61
+#: data/org.gnome.Yelp.metainfo.xml.in:63 src/yelp-window.c:1168
 msgid "The GNOME Project"
 msgstr "GNOME projekts"
 
-#: libyelp/yelp-bz2-decompressor.c:143 libyelp/yelp-lzma-decompressor.c:152
+#: libyelp/yelp-bz2-decompressor.c:145 libyelp/yelp-lzma-decompressor.c:154
 msgid "Invalid compressed data"
 msgstr "Nederīgi saspiestie dati"
 
-#: libyelp/yelp-bz2-decompressor.c:149 libyelp/yelp-lzma-decompressor.c:158
+#: libyelp/yelp-bz2-decompressor.c:151 libyelp/yelp-lzma-decompressor.c:160
 msgid "Not enough memory"
 msgstr "Nepietiek atmiņas"
 
-#: libyelp/yelp-docbook-document.c:292 libyelp/yelp-info-document.c:221
-#: libyelp/yelp-mallard-document.c:306 libyelp/yelp-mallard-document.c:464
-#: libyelp/yelp-man-document.c:199
+#: libyelp/yelp-docbook-document.c:298 libyelp/yelp-info-document.c:220
+#: libyelp/yelp-mallard-document.c:312 libyelp/yelp-mallard-document.c:477
+#: libyelp/yelp-man-document.c:198
 #, c-format
 msgid "The page ‘%s’ was not found in the document ‘%s’."
-msgstr "Lapa “%s” netika atrasta dokumentā “%s”."
+msgstr "Lapa „%s” netika atrasta dokumentā „%s”."
 
-#: libyelp/yelp-docbook-document.c:331 libyelp/yelp-info-document.c:358
-#: libyelp/yelp-man-document.c:336
+#: libyelp/yelp-docbook-document.c:337 libyelp/yelp-info-document.c:357
+#: libyelp/yelp-man-document.c:335
+#, c-format
 msgid "The file does not exist."
 msgstr "Datne neeksistē."
 
-#: libyelp/yelp-docbook-document.c:341 libyelp/yelp-info-document.c:368
-#: libyelp/yelp-man-document.c:346
+#: libyelp/yelp-docbook-document.c:347 libyelp/yelp-info-document.c:367
+#: libyelp/yelp-man-document.c:345
 #, c-format
 msgid "The file ‘%s’ does not exist."
-msgstr "Datne “%s” neeksistē."
+msgstr "Datne „%s” neeksistē."
 
-#: libyelp/yelp-docbook-document.c:359
+#: libyelp/yelp-docbook-document.c:365
 #, c-format
 msgid ""
 "The file ‘%s’ could not be parsed because it is not a well-formed XML "
 "document."
 msgstr ""
-"Datni ar nosaukumu “%s” nevar parsēt, tāpēc ka tā nav korekti noformēts XML "
+"Datni ar nosaukumu „%s” nevar parsēt, tāpēc ka tā nav korekti noformēts XML "
 "dokuments."
 
-#: libyelp/yelp-docbook-document.c:372
+#: libyelp/yelp-docbook-document.c:378
 #, c-format
 msgid ""
 "The file ‘%s’ could not be parsed because one or more of its included files "
 "is not a well-formed XML document."
 msgstr ""
-"Datni ar nosaukumu “%s” nevar parsēt, tāpēc, ka viena vai vairākas iekļautās "
+"Datni ar nosaukumu „%s” nevar parsēt, tāpēc, ka viena vai vairākas iekļautās "
 "datnes nav korekti noformēts XML dokuments."
 
-#: libyelp/yelp-docbook-document.c:810
+#: libyelp/yelp-docbook-document.c:813
 msgid "Unknown"
 msgstr "Nezināms"
 
-#: libyelp/yelp-docbook-document.c:908 libyelp/yelp-info-document.c:301
-#: libyelp/yelp-man-document.c:279
+#: libyelp/yelp-docbook-document.c:911 libyelp/yelp-info-document.c:300
+#: libyelp/yelp-man-document.c:278
 #, c-format
 msgid "The requested page was not found in the document ‘%s’."
-msgstr "Pieprasītā lapa netika atrasta dokumentā “%s”."
+msgstr "Pieprasītā lapa netika atrasta dokumentā „%s”."
 
-#: libyelp/yelp-document.c:1068
+#: libyelp/yelp-document.c:889
 #, c-format
 msgid "Search results for “%s”"
-msgstr "Meklēšanas rezultāti, meklējot \"%s\""
+msgstr "Meklēšanas rezultāti vaicājumam „%s”"
 
-#: libyelp/yelp-document.c:1080
-#, c-format
-msgid "No matching help pages found in “%s”."
-msgstr "Netika atrastas atbilstošas palīdzības lapas iekš “%s”."
-
-#: libyelp/yelp-document.c:1086
+#: libyelp/yelp-document.c:902
 msgid "No matching help pages found."
 msgstr "Netika atrastas atbilstošas palīdzības lapas."
 
 #: libyelp/yelp-error.c:35
+#, c-format
 msgid "An unknown error occurred."
-msgstr "Gadījās nezināma kļūda."
+msgstr "Radās nezināma kļūda."
 
-#: libyelp/yelp-help-list.c:548 libyelp/yelp-help-list.c:557
+#: libyelp/yelp-help-list.c:539
 msgid "All Help Documents"
 msgstr "Visi palīdzības dokumenti"
 
-#: libyelp/yelp-info-document.c:383
+#: libyelp/yelp-info-document.c:382
 #, c-format
 msgid ""
 "The file ‘%s’ could not be parsed because it is not a well-formed info page."
@@ -154,330 +156,267 @@ msgstr ""
 "Datni ar nosaukumu “%s“ nevar parsēt, tāpēc ka tā nav pareizi noformēta info "
 "lapa."
 
-#: libyelp/yelp-mallard-document.c:348
+#: libyelp/yelp-mallard-document.c:354
 #, c-format
 msgid "The directory ‘%s’ does not exist."
-msgstr "Direktorija “%s” neeksistē."
+msgstr "Mape „%s” neeksistē."
 
-#: libyelp/yelp-search-entry.c:434
-#, c-format
-msgid "Search for “%s”"
-msgstr "Meklēt “%s”"
-
-#: libyelp/yelp-transform.c:369 libyelp/yelp-transform.c:384
+#: libyelp/yelp-transform.c:379 libyelp/yelp-transform.c:394
 #, c-format
 msgid "The XSLT stylesheet ‘%s’ is either missing or not valid."
-msgstr "XSLT stilu saraksts “%s” vai nu neeksistē, vai arī nav pareizs."
+msgstr "XSLT stila lapa „%s” vai nu neeksistē, vai arī nav derīga."
 
-#: libyelp/yelp-transform.c:518
+#: libyelp/yelp-transform.c:528
 msgid "No href attribute found on yelp:document\n"
 msgstr "yelp:document nesatur href atribūtu\n"
 
-#: libyelp/yelp-transform.c:533
+#: libyelp/yelp-transform.c:543
 msgid "Out of memory"
 msgstr "Nepietiek atmiņas"
 
-#: libyelp/yelp-view.c:248
-msgid "C_opy Code Block"
-msgstr "K_opēt koda bloku"
-
-#: libyelp/yelp-view.c:253
-msgid "_Copy Link Location"
-msgstr "_Kopēt saites adresi"
-
-#: libyelp/yelp-view.c:258
-msgid "_Open Link"
-msgstr "_Atvērt saiti"
-
-#: libyelp/yelp-view.c:263
-msgid "Open Link in New _Window"
-msgstr "Atvērt saiti jaunā _logā"
-
-#: libyelp/yelp-view.c:273
-msgid "_Install Packages"
-msgstr "_Instalēt pakotnes"
-
-#: libyelp/yelp-view.c:278
-msgid "Save Code _Block As…"
-msgstr "Saglabāt koda _bloku kā…"
-
-#: libyelp/yelp-view.c:293
-msgid "_Copy Text"
-msgstr "_Kopēt tekstu"
-
-#: libyelp/yelp-view.c:805 libyelp/yelp-view.c:2138
+#: libyelp/yelp-view.c:814 libyelp/yelp-view.c:2098
 #, c-format
 msgid "The URI ‘%s’ does not point to a valid page."
 msgstr "URI “%s“ nenorāda uz derīgu lapu."
 
-#: libyelp/yelp-view.c:811 libyelp/yelp-view.c:2144
+#: libyelp/yelp-view.c:820 libyelp/yelp-view.c:2104
+#, c-format
 msgid "The URI does not point to a valid page."
 msgstr "URI nenorāda uz derīgu lapu."
 
-#: libyelp/yelp-view.c:816 libyelp/yelp-view.c:2150
+#: libyelp/yelp-view.c:825 libyelp/yelp-view.c:2110
 #, c-format
 msgid "The URI ‘%s’ could not be parsed."
-msgstr "Nevarēja pasēt URI “%s”."
+msgstr "Nevarēja parsēt URI „%s”."
 
-#: libyelp/yelp-view.c:821
+#: libyelp/yelp-view.c:830
+#, c-format
 msgid "Unknown Error."
 msgstr "Nezināma kļūda."
 
-#: libyelp/yelp-view.c:975
+#: libyelp/yelp-view.c:967
 msgid "You do not have PackageKit. Package install links require PackageKit."
 msgstr ""
 "Jums nav PackageKit. Pakotņu instalēšanas saitēm ir nepieciešams PackageKit."
 
-#: libyelp/yelp-view.c:1222
+#: libyelp/yelp-view.c:972
+msgid "Package Install Link Error"
+msgstr "Pakotnes instalēšanas saites kļūda"
+
+#: libyelp/yelp-view.c:973 libyelp/yelp-view.c:1172 libyelp/yelp-view.c:1306
+#: libyelp/yelp-view.c:1316
+msgid "_Close"
+msgstr "_Aizvērt"
+
+#: libyelp/yelp-view.c:1171
+msgid "Failed to Save Image"
+msgstr "Neizdevās saglabāt attēlu"
+
+#: libyelp/yelp-view.c:1230
 msgid "Save Image"
 msgstr "Saglabāt attēlu"
 
-#: libyelp/yelp-view.c:1321
+#: libyelp/yelp-view.c:1305 libyelp/yelp-view.c:1315
+msgid "Failed to Save Code"
+msgstr "Neizdevās saglabāt kodu"
+
+#: libyelp/yelp-view.c:1350
 msgid "Save Code"
 msgstr "Saglabāt kodu"
 
-#: libyelp/yelp-view.c:1417
+#: libyelp/yelp-view.c:1404
 #, c-format
 msgid "Send email to %s"
 msgstr "Sūtīt e-pasta vēstuli uz %s"
 
-#: libyelp/yelp-view.c:1521
-msgid "_Save Image As…"
-msgstr "_Saglabāt attēlu kā..."
+#: libyelp/yelp-view.c:1416
+msgid "_Install Packages"
+msgstr "_Instalēt pakotnes"
 
-#: libyelp/yelp-view.c:1522
+#: libyelp/yelp-view.c:1423
+msgid "_Open Link"
+msgstr "_Atvērt saiti"
+
+#: libyelp/yelp-view.c:1431
+msgid "_Copy Link Location"
+msgstr "_Kopēt saites adresi"
+
+#: libyelp/yelp-view.c:1438
+msgid "Open Link in New _Window"
+msgstr "Atvērt saiti jaunā _logā"
+
+#: libyelp/yelp-view.c:1485
+msgid "_Save Image As…"
+msgstr "_Saglabāt attēlu kā…"
+
+#: libyelp/yelp-view.c:1486
 msgid "_Save Video As…"
 msgstr "_Saglabāt video kā…"
 
-#: libyelp/yelp-view.c:1530
+#: libyelp/yelp-view.c:1495
 msgid "S_end Image To…"
 msgstr "Sūtīt attēlu _uz…"
 
-#: libyelp/yelp-view.c:1531
+#: libyelp/yelp-view.c:1496
 msgid "S_end Video To…"
 msgstr "Sūtīt vid_eo uz…"
 
-#: libyelp/yelp-view.c:1872
+#: libyelp/yelp-view.c:1509
+msgid "_Copy Text"
+msgstr "_Kopēt tekstu"
+
+#: libyelp/yelp-view.c:1530
+msgid "C_opy Code Block"
+msgstr "K_opēt koda bloku"
+
+#: libyelp/yelp-view.c:1536
+msgid "Save Code _Block As…"
+msgstr "Saglabāt koda _bloku kā…"
+
+#: libyelp/yelp-view.c:1853
 #, c-format
 msgid "Could not load a document for ‘%s’"
 msgstr "Nevarēja ielādēt “%s“ dokumentu"
 
-#: libyelp/yelp-view.c:1878
+#: libyelp/yelp-view.c:1859
+#, c-format
 msgid "Could not load a document"
 msgstr "Nevarēja ielādēt dokumentu"
 
-#: libyelp/yelp-view.c:1962
+#: libyelp/yelp-view.c:1905
 msgid "Document Not Found"
 msgstr "Dokuments nav atrasts"
 
-#: libyelp/yelp-view.c:1964
+#: libyelp/yelp-view.c:1907
 msgid "Page Not Found"
 msgstr "Lapa nav atrasta"
 
-#: libyelp/yelp-view.c:1967
+#: libyelp/yelp-view.c:1910
 msgid "Cannot Read"
 msgstr "Nevar nolasīt"
 
-#: libyelp/yelp-view.c:1973
+#: libyelp/yelp-view.c:1916
 msgid "Unknown Error"
 msgstr "Nezināma kļūda"
 
-#: libyelp/yelp-view.c:1993
-msgid "Search for packages containing this document."
-msgstr "Meklēt pakotnes, kas satur šo dokumentu."
+#: libyelp/yelp-view.c:1935
+msgid "Find Packages Containing This Document"
+msgstr "Meklēt pakotnes, kas satur šo dokumentu"
 
-#: src/yelp-application.c:59
-msgid "Turn on editor mode"
-msgstr "Ieslēgt redaktora režīmu"
-
-#: src/yelp-application.c:270 src/yelp-window.c:1188 src/yelp-window.c:1196
-#: yelp.desktop.in:3
-msgid "Help"
-msgstr "Palīdzība"
-
-#: src/yelp-window.c:343
-msgid "Back"
-msgstr "Atpakaļ"
-
-#: src/yelp-window.c:350
-msgid "Forward"
-msgstr "Uz priekšu"
-
-#: src/yelp-window.c:361
-msgid "Menu"
-msgstr "Izvēlne"
-
-#: src/yelp-window.c:366
-msgid "New Window"
-msgstr "Jauns logs"
-
-#: src/yelp-window.c:367
-msgid "Find…"
-msgstr "Meklēt…"
-
-#: src/yelp-window.c:368
-msgid "Print…"
-msgstr "Drukāt…"
-
-#: src/yelp-window.c:373
-msgid "Previous Page"
-msgstr "Iepriekšējā lappuse"
-
-#: src/yelp-window.c:374
-msgid "Next Page"
-msgstr "Nākamā lappuse"
-
-#: src/yelp-window.c:379
-msgid "Larger Text"
-msgstr "Lielāks teksts"
-
-#: src/yelp-window.c:380
-msgid "Smaller Text"
-msgstr "Mazāks teksts"
-
-#: src/yelp-window.c:385
-msgid "All Help"
-msgstr "Visa palīdzība"
-
-#: src/yelp-window.c:407
-msgid "Search (Ctrl+S)"
-msgstr "Meklēt (Ctrl+S)"
-
-#: src/yelp-window.c:424
-msgid "Bookmarks"
-msgstr "Grāmatzīmes"
-
-#: src/yelp-window.c:441
-msgid "No bookmarks"
-msgstr "Nav grāmatzīmju"
-
-#: src/yelp-window.c:449
-msgid "Add Bookmark"
-msgstr "Pievienot Grāmatzīmi"
-
-#: src/yelp-window.c:455
-msgid "Remove Bookmark"
-msgstr "Izņemt grāmatzīmi"
-
-#: yelp.desktop.in:4
+#: org.gnome.Yelp.desktop.in:3
 msgid "Get help with GNOME"
-msgstr "Saņemt palīdzību ar GNOME"
+msgstr "Saņemt palīdzību par GNOME"
 
-#: yelp.desktop.in:5
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
+#: org.gnome.Yelp.desktop.in:5
 msgid "documentation;information;manual;help;"
 msgstr "dokumentācija;informācija;rokasgrāmata;palīdzība;palīgā;"
 
-#: yelp.desktop.in:8
-msgid "org.gnome.Yelp"
-msgstr "org.gnome.Yelp"
+#: src/yelp-application.c:57
+msgid "Turn on editor mode"
+msgstr "Ieslēgt redaktora režīmu"
 
-#~ msgid "Indexed"
-#~ msgstr "Indeksēts"
+#. Title is set dynamically
+#: src/yelp-search-entry.c:346
+msgid "Browse all search results"
+msgstr "Pārlūkot visus meklēšanas rezultātus"
 
-#~ msgid "Whether the document content has been indexed"
-#~ msgstr "Vai dokumenta saturs ir ticis indeksēts"
+#. Update label on the "Search for X" result
+#: src/yelp-search-entry.c:568
+#, c-format
+msgid "Search for “%s”"
+msgstr "Meklēt „%s”"
 
-#~ msgid "Document URI"
-#~ msgstr "Dokumenta URI"
+#. TRANSLATORS Credit yourself here. Appears in about dialog.
+#: src/yelp-window.c:1172
+msgid "translator-credits"
+msgstr ""
+"Raivis Dejus <orvils@gmail.com>\n"
+"Pēteris Krišjānis <pecisk@inbox.lv>\n"
+"Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
+"Rihards Priedītis <rprieditis@gmail.com>"
 
-#~ msgid "The URI which identifies the document"
-#~ msgstr "URI, kas identificē dokumentu"
+#: src/yelp-window.ui:9
+msgid "New Window"
+msgstr "Jauns logs"
 
-#~ msgid "View"
-#~ msgstr "Skats"
+#: src/yelp-window.ui:13
+msgid "Find in Page…"
+msgstr "Meklēt lappusē…"
 
-#~ msgid "A YelpView instance to control"
-#~ msgstr "YelpView instance, ko vadīt"
+#: src/yelp-window.ui:17
+msgid "Print…"
+msgstr "Drukāt…"
 
-#~ msgid "A YelpBookmarks implementation instance"
-#~ msgstr "YelpBookmarks realizācijas instance"
+#: src/yelp-window.ui:23
+msgid "Previous Page"
+msgstr "Iepriekšējā lappuse"
 
-#~ msgid "GtkSettings"
-#~ msgstr "GtkSettings"
+#: src/yelp-window.ui:27
+msgid "Next Page"
+msgstr "Nākamā lappuse"
 
-#~ msgid "A GtkSettings object to get settings from"
-#~ msgstr "GtkSettings objekts, no kā saņemt iestatījumus"
+#: src/yelp-window.ui:38
+msgid "All Help"
+msgstr "Visa palīdzība"
 
-#~ msgid "GtkIconTheme"
-#~ msgstr "GtkIconTheme"
+#: src/yelp-window.ui:44
+msgid "About Help"
+msgstr "Par palīdzību"
 
-#~ msgid "A GtkIconTheme object to get icons from"
-#~ msgstr "GtkIconTheme objekts, no kā saņemt ikonas"
+#: src/yelp-window.ui:78 src/yelp-window.ui:218
+msgid "Back"
+msgstr "Atpakaļ"
 
-#~ msgid "Font Adjustment"
-#~ msgstr "Fontu pieregulēšana"
+#: src/yelp-window.ui:86 src/yelp-window.ui:226
+msgid "Forward"
+msgstr "Uz priekšu"
 
-#~ msgid "A size adjustment to add to font sizes"
-#~ msgstr "Izmēra regulējums, ko pievienot fonta izmēram"
+#: src/yelp-window.ui:95
+msgid "Menu"
+msgstr "Izvēlne"
 
-#~ msgid "Show Text Cursor"
-#~ msgstr "Radīt teksta kursoru"
+#: src/yelp-window.ui:105
+msgid "Search (Ctrl+S)"
+msgstr "Meklēt (Ctrl+S)"
 
-#~ msgid "Show the text cursor or caret for accessible navigation"
-#~ msgstr "Rādīt teksta kursoru pieejamākai navigācijai"
+#: src/yelp-window.ui:113
+msgid "Bookmarks"
+msgstr "Grāmatzīmes"
 
-#~ msgid "Editor Mode"
-#~ msgstr "Redaktora režīms"
+#: src/yelp-window.ui:153
+msgid "Search in page…"
+msgstr "Meklēt lappusē…"
 
-#~ msgid "Enable features useful to editors"
-#~ msgstr "Aktivēt iespējas, kas noder redaktoram"
+#: src/yelp-window.ui:161
+msgid "Previous"
+msgstr "Iepriekšējais"
 
-#~ msgid "Database filename"
-#~ msgstr "Datubāzes datnes nosaukums"
+#: src/yelp-window.ui:173
+msgid "Next"
+msgstr "Nākamais"
 
-#~ msgid "The filename of the sqlite database"
-#~ msgstr "Nosaukums sqlite datubāzes datnei"
+#: src/yelp-window.ui:185
+msgid "Close Search"
+msgstr "Aizvērt meklēšanu"
 
-#~ msgid "XSLT Stylesheet"
-#~ msgstr "XSLT stilu saraksts"
+#: src/yelp-window.ui:249
+msgid "Shrink Text"
+msgstr "Samazināt tekstu"
 
-#~ msgid "The location of the XSLT stylesheet"
-#~ msgstr "XSLT stilu saraksta atrašanās vieta"
+#: src/yelp-window.ui:260
+msgid "Reset Size"
+msgstr "Atiestatīt izmēru"
 
-#~ msgid "Yelp URI"
-#~ msgstr "Yelp URI"
+#: src/yelp-window.ui:277
+msgid "Enlarge Text"
+msgstr "Palielināt tekstu"
 
-#~ msgid "A YelpUri with the current location"
-#~ msgstr "YelpUri ar pašreizējo atrašanās vietu"
+#: src/yelp-window.ui:324
+msgid "Add Bookmark"
+msgstr "Pievienot grāmatzīmi"
 
-#~ msgid "Loading State"
-#~ msgstr "Ielādē stāvokli"
-
-#~ msgid "The loading state of the view"
-#~ msgstr "Ielādē skata stāvokli"
-
-#~ msgid "Page ID"
-#~ msgstr "Lapas ID"
-
-#~ msgid "The ID of the root page of the page being viewed"
-#~ msgstr "Saknes lapas ID lapai, kas tagad tiek skatīta"
-
-#~ msgid "Root Title"
-#~ msgstr "Saknes virsraksts"
-
-#~ msgid "The title of the root page of the page being viewed"
-#~ msgstr "Saknes lapas virsraksts lapai, kas tagad tiek skatīta"
-
-#~ msgid "Page Title"
-#~ msgstr "Lapas virsraksts"
-
-#~ msgid "The title of the page being viewed"
-#~ msgstr "Virsraksts lapai, kas tagad tiek skatīta"
-
-#~ msgid "Page Description"
-#~ msgstr "Lapas apraksts"
-
-#~ msgid "The description of the page being viewed"
-#~ msgstr "Apraksts lapai, kas tagad tiek skatīta"
-
-#~ msgid "Page Icon"
-#~ msgstr "Lapas ikona"
-
-#~ msgid "The icon of the page being viewed"
-#~ msgstr "Ikona lapai, kas tagad tiek skatīta"
-
-#~ msgid "Application"
-#~ msgstr "Lietotne"
-
-#~ msgid "A YelpApplication instance that controls this window"
-#~ msgstr "YelpApplication instance, kas vada šo logu"
+#: src/yelp-window.ui:335
+msgid "Remove Bookmark"
+msgstr "Noņemt grāmatzīmi"
